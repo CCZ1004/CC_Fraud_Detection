@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+joblib
+numpy
+pandas
+scikit-learn
+xgboost
+prometheus-client
+evidently
+requests
