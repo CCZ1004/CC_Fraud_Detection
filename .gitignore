@@ -1,0 +1,38 @@
+# Dataset (too large for GitHub)
+dataset/
+data/
+
+# Trained model
+model/fraud_model.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Grafana data volume
+grafana_data/
+
+# Drift reports (generated at runtime)
+data/drift_reports/
